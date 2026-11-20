@@ -32,9 +32,10 @@ web services.
 ## What could NOT be restored
 
 - **`wp-content/uploads/` media — never crawled by the Wayback Machine.** All
-  ~150 project thumbnails, profile photos, and the projects-index tile images
-  (URLs preserved in the HTML, listed in the restore request) will 404 until
-  the university backup is found. The pages render structurally without them.
+  364 project thumbnails, profile photos, and background images (URLs
+  preserved in the HTML, enumerated in `docs/2017-missing-uploads.txt`) will
+  404 until the university backup is found. The pages render structurally
+  without them.
 - Individual 2017 project detail pages — the original site linked projects to
   each person's profile page (not standalone project pages); those profile
   pages are included. Wayback's capture of `/2017/projects/` is the full

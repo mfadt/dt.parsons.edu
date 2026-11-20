@@ -41,8 +41,8 @@ Requests:
 Why it matters: this is the published thesis archive for the 2017 cohort
 (project pages, student and faculty profiles). The Internet Archive captured
 the pages but never crawled the site's wp-content/uploads/ media, so all
-thumbnail and project imagery survives only in university copies. A backup is
-the only complete restoration.
+thumbnail and project imagery survives only in university copies (the 364
+affected URLs are attached). A backup is the only complete restoration.
 
 Timeline: show May 2017 (theme mfadtspectrum, WP multi-site "site 3"); site
 maintained past the show; last surviving live-file capture 2024-11-22;
