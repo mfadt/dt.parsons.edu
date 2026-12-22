@@ -1,5 +1,7 @@
 # Repository Guidelines
 
+Memory: read HANDOFF.md first; record decisions in DECISIONS.md; update both and commit before ending a session (see ~/AGENTS.md § MEMORY).
+
 ## Project Overview
 
 Single hand-authored home page for **dt.parsons.edu** — the BFA/MFA Design & Technology programs at Parsons / The New School. The page is "The Executed Chance Score": a newsprint sheet whose background is procedurally drawn on canvas, seeded by an I Ching–style chance cast (hexagram, score number, seed hex) printed as a visible receipt. The page links out to degree pages, curriculum, and year thesis archives; it hosts no work itself.
